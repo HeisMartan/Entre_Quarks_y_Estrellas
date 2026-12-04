@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Un proyecto universitario para explorar partículas y cosmología con lecturas breves y experimentos interactivos.">
+  <title>Entre Quarks y Estrellas · Partículas y Cosmología</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="galaxy-background" aria-hidden="true"><img id="galaxy-image" src="assets/pilares.jpg" alt="" decoding="async" fetchpriority="high"></div>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="header wrap">
+    <a class="brand" href="#inicio" aria-label="Entre Quarks y Estrellas, inicio"><span class="brand-icon">✳</span> Entre Quarks y Estrellas<span class="brand-dot">.</span></a>
+    <nav aria-label="Navegación principal"><a href="#temas">Explora un tema</a><a href="#noticias">Noticias</a><a href="#laboratorios">Laboratorios</a></nav>
+  </header>
+  <main id="contenido">
+    <section class="hero wrap" id="inicio">
+      <div class="hero-copy"><p class="eyebrow"><span class="status"></span> PARTÍCULAS Y COSMOLOGÍA</p>
+        <h1>El universo,<br>a escala de tu<br><em>curiosidad.</em></h1>
+        <p class="intro">De lo más pequeño a lo inmenso. Ideas de física para leer sin prisa, hacerse preguntas y experimentar con tus propias manos.</p>
+        <div class="actions"><a class="button" href="#temas">Elegir mi próxima exploración <span>↗</span></a><a class="text-link" href="#noticias">Asomarme a la actualidad ↓</a></div>
+        <p class="hero-note">¡No te preocupes! Si no sabes de física, este es precisamente el lugar correcto para conocer lo más apasionante de nuestra disciplina. Empieza a explorar y conocer.</p>
+      </div>
+    </section>
+    <div class="scale-strip"><div class="wrap"><span>OBSERVAR</span><span>→</span><span>PREGUNTAR</span><span>→</span><span>EXPERIMENTAR</span><span>→</span><span>VOLVER A PREGUNTAR</span></div></div>
+
+
+    <section class="section wrap topic-menu" id="temas" aria-labelledby="topics-heading">
+      <div class="section-head"><div><p class="eyebrow">ELIGE TU PUNTO DE PARTIDA</p><h2 id="topics-heading">Sumérgete en algún tema<br>que te apasione.</h2></div><p>No hay un orden obligatorio.<br>Empieza por la pregunta que te intrigue.</p></div>
+      <div class="topic-grid">
+        <a class="topic-card" href="agujeros-negros.html"><div class="topic-card-copy"><span class="topic-number">01 / GRAVEDAD</span><span class="topic-symbol" aria-hidden="true">◉</span><h3>Agujeros negros</h3><p>¿Puede el espacio-tiempo tener una frontera sin regreso?</p><span class="topic-meta">Lectura + ecuaciones + laboratorio</span><span class="topic-action">Cruzar hacia el tema ↗</span></div><figure class="topic-card-photo"><img src="assets/agujero-negro.jpg" alt="Visualización científica de un agujero negro y su disco de acreción" loading="lazy" decoding="async"><figcaption>NASA / Jeremy Schnittman</figcaption></figure></a>
+        <a class="topic-card" href="luz-del-universo.html"><div class="topic-card-copy"><span class="topic-number">02 / LUZ Y COSMOS</span><span class="topic-symbol" aria-hidden="true">∿</span><h3>La luz que se estira</h3><p>¿Qué nos cuenta la luz sobre la expansión del universo?</p><span class="topic-meta">Lectura + laboratorio</span><span class="topic-action">Explorar el corrimiento al rojo ↗</span></div><figure class="topic-card-photo"><img src="assets/campo-profundo.jpg" alt="Galaxias del campo profundo de Hubble" loading="lazy" decoding="async"><figcaption>NASA, ESA y equipo HUDF09</figcaption></figure></a>
+        <a class="topic-card" href="efecto-tunel.html"><div class="topic-card-copy"><span class="topic-number">03 / MUNDO CUÁNTICO</span><span class="topic-symbol" aria-hidden="true">ψ</span><h3>¿Atravesar una pared?</h3><p>Una barrera que parece imposible. Una probabilidad que no es cero.</p><span class="topic-meta">Lectura + imágenes + laboratorio</span><span class="topic-action">Explorar el efecto túnel ↗</span></div><figure class="topic-card-photo"><img src="assets/punta-tunel.jpg" alt="Punta de un microscopio de efecto túnel frente a una muestra" loading="lazy" decoding="async"><figcaption>Royce Hunt · CC BY-SA 2.5</figcaption></figure></a>
+        <a class="topic-card" href="viajar-al-futuro.html"><div class="topic-card-copy"><span class="topic-number">04 / RELATIVIDAD</span><span class="topic-symbol" aria-hidden="true">τ</span><h3>¿Podrías viajar al futuro?</h3><p>Dos relojes, un viaje y una pregunta: ¿envejeceríamos igual?</p><span class="topic-meta">Lectura + laboratorio + paradoja</span><span class="topic-action">Explorar el tiempo ↗</span></div><figure class="topic-card-photo"><img src="assets/tierra-relatividad.jpg" alt="La Tierra y el cielo vistos desde la Estación Espacial Internacional" loading="lazy" decoding="async"><figcaption>NASA / Don Pettit</figcaption></figure></a>
+<a class="topic-card" href="zoologico-particulas.html"><div class="topic-card-copy"><span class="topic-number">05 / PARTÍCULAS</span><span class="topic-symbol" aria-hidden="true">q</span><h3>El zoológico de partículas</h3><p>Quarks, leptones y bosones: un mapa para entender quién es quién.</p><span class="topic-meta">Lectura + explorador + reto de cargas</span><span class="topic-action">Conocer las familias</span></div><figure class="topic-card-photo"><img src="assets/zoologico-cms.jpg" alt="Fotografía del detector CMS, utilizado para estudiar partículas" loading="lazy" decoding="async"><figcaption>Gerdt · dominio público</figcaption></figure></a>      </div>
+    </section>
+    <section class="section wrap physics-news" id="noticias" aria-labelledby="news-heading">
+      <span id="articulos" class="news-legacy-anchor" aria-hidden="true"></span>
+      <div class="section-head news-heading-row"><div><p class="eyebrow">Novedades y noticias en torno a la física</p><h2 id="news-heading">La física en constante<br>expansión</h2></div></div>
+      <div class="news-layout">
+        <article class="news-feature" aria-labelledby="news-feature-heading"><a class="news-feature-link" href="nobel-fisica-2026.html"><figure class="news-feature-image"><img src="assets/icecube-nobel.jpg" alt="Laboratorio IceCube en el hielo antártico, bajo un cielo azul al crepúsculo" loading="lazy" decoding="async"><figcaption>Alicia Fattorini · IceCube/NSF</figcaption><span class="news-image-label">NOBEL DE FÍSICA 2026</span></figure><div class="news-feature-copy"><p class="tag">PARTÍCULAS Y COSMOS / <time datetime="2026-10-06">6 OCT 2026</time></p><h3 id="news-feature-heading">Escuchar el universo bajo el hielo: el Nobel de Física 2026</h3><p>Francis Halzen, IceCube y los neutrinos de alta energía: qué se premió, cómo funciona el observatorio y dónde profundizar.</p><div class="news-card-bottom"><span class="news-coming">Leer la síntesis ↗</span></div></div></a></article>
+        <div class="news-briefs" aria-label="Más noticias"><article class="news-brief news-brief-casa"><div class="news-brief-top"><p class="tag">ESTRELLAS Y COSMOS / <time datetime="2026-11-23">23 NOV 2026</time></p></div><h3><a href="casiopea-a.html">Webb: pistas de las últimas horas antes de una explosión estelar</a></h3><p>El polvo de Casiopea A permite investigar cómo pudieron mezclarse las capas de su estrella original antes de explotar.</p><a class="news-coming" href="casiopea-a.html">Leer la síntesis</a></article><article class="news-brief news-brief-atoms"><div class="news-brief-top"><p class="tag">ÁTOMOS Y COSMOS / <time datetime="2026-11-04">4 NOV 2026</time></p></div><h3><a href="atomos-ultrafrios.html">¿Imitar un agujero negro con átomos ultrafríos?</a></h3><p>Ondas de materia entre barreras de luz reproducen dinámicas relacionadas con los horizontes. Qué observaron y hasta dónde llega la analogía.</p><a class="news-coming" href="atomos-ultrafrios.html">Leer la síntesis</a></article>
+          <article class="news-brief news-brief-webb"><div class="news-brief-top"><p class="tag">ASTRONOMÍA / 28 ENE 2026</p></div><h3><a href="webb-mom-z14.html">James Webb: una galaxia casi al principio del universo</a></h3><p>MoM-z14 ya brillaba 280 millones de años después del Big Bang. Qué sabemos y qué preguntas abre.</p><a class="news-coming" href="webb-mom-z14.html">Leer la síntesis ↗</a></article>
+        </div>
+      </div>
+      <div class="news-editorial-note"><span class="news-editorial-mark" aria-hidden="true">↳</span><p><strong>Una síntesis para orientarte. Fuentes para ir más lejos.</strong><br>En esta sección de noticias, cada entrada presenta una descripción del hallazgo, la razón de su importancia y, sobre todo, fuentes para seguir investigando las novedades con mayor profundidad.</p></div>
+    </section>
+
+    <section class="wrap lab-index" id="laboratorios" aria-label="Menú de laboratorios"><div class="lab-directory"><p class="eyebrow">ELIGE UN EXPERIMENTO</p><a href="agujeros-negros.html#laboratorio-horizonte">01 · El horizonte de un agujero negro ↗</a><a href="luz-del-universo.html#laboratorio-luz">02 · La luz en un universo en expansión ↓</a><a href="viajar-al-futuro.html#laboratorio-tiempo">03 · Una nave y dos relojes ↗</a><a href="efecto-tunel.html#laboratorio-tunel">04 · Atrévete a cruzar la barrera ↗</a><a href="zoologico-particulas.html#laboratorio-cargas">05 · Tres quarks, ¿qué carga?</a></div></section>
+    
+    
+    
+    
+
+    
+  </main>
+  <footer class="wrap"><a class="brand" href="#inicio">Entre Quarks y Estrellas.</a><a href="#temas">Explorar los temas ↗</a><small class="background-credit">Fondo: Pilares de la Creación · James Webb (NIRCam y MIRI). NASA, ESA, CSA, STScI. Procesamiento: J. DePasquale, A. Pagan y A. Koekemoer (STScI). <a href="https://science.nasa.gov/asset/webb/pillars-of-creation-nircam-and-miri-composite-image/" target="_blank" rel="noopener noreferrer">Imagen original ↗</a></small><div class="site-about" id="proyecto"><p><strong>Entre Quarks y Estrellas</strong> es un proyecto académico universitario creado por dos amigos estudiantes de Física de la <strong>Universidad Nacional de Colombia</strong>.</p><p>Queremos acercar el conocimiento profundo de la física de forma accesible y rigurosa, mediante lecturas divulgativas, expresiones matemáticas, imágenes y experimentos interactivos. Un espacio para explorar, hacer preguntas y seguir aprendiendo con distintos recursos didácticos.</p></div></footer>
+</body>
+</html>
