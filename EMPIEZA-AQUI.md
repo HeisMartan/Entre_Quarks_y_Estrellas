@@ -13,7 +13,7 @@ Esta es la carpeta original y actual del sitio. Abre index.html para verlo en tu
 
 ## Subir a GitHub
 
-En HeisMartan/Entre_Quarks_y_Estrellas, abre Add file → Upload files. Arrastra el contenido de esta carpeta, incluida assets, sin envolverlo en otra carpeta. index.html debe quedar junto a README.md. No subas un ZIP. Guarda con Commit changes.
+En HeisMartan/Entre_Quarks_y_Estrellas, abre Add file → Upload files. Arrastra el contenido de esta carpeta, incluida assets, sin envolverlo en otra carpeta. Index.html debe quedar junto a README.md. No subas un ZIP. Guarda con Commit changes.
 
 Para activar el sitio: Settings → Pages → Deploy from a branch → main → /(root) → Save. La dirección esperada es https://HeisMartan.github.io/Entre_Quarks_y_Estrellas/ .
 
@@ -21,4 +21,4 @@ Para actualizar, sube los archivos modificados desde esta misma carpeta. La copi
 
 ## Editar y probar
 
-Conserva los nombres de los archivos y las rutas. Después de guardar, recarga con Ctrl + F5. Las lecturas y actividades funcionan localmente; los enlaces a fuentes externas requieren internet.
+Conserva los nombres de los archivos y las rutas. Después de guardar, recarga con Ctrl + F5. Las lecturas y actividades funcionan localmente. Los enlaces a fuentes externas requieren internet.
