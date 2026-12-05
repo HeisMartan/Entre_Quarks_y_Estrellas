@@ -29,3 +29,6 @@ Las fotografías se presentan con encuadre de fondo y capa oscura. Las visualiza
 
 - Apoyos laterales de efecto túnel: assets/tunel-comparacion-clasica.jpg, Cranberry, dominio público. Fuente: https://commons.wikimedia.org/wiki/File:QuantumTunnel.jpg . Diagrama simplificado de un perfil de energía, no trayectoria observada. Archivo original completo.
 - Animación externa del efecto túnel: assets/tunel-comparacion-animada.webm y assets/tunel-animacion-poster.jpg, DeRham00. Fuente: https://commons.wikimedia.org/wiki/File:Quantumvsclassical.ogv . CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/ . Vídeo WebM y miniatura generados por Wikimedia Commons, contenido sin editar. Representación explicativa, no filmación de una partícula.
+
+
+- Representación de lectura STM: assets/tunel-stm-ilustracion.svg. Esquema vectorial propio de Entre Quarks y Estrellas, con manchas claras como máximos de contraste. Ilustración conceptual, sin datos experimentales ni escala física. No representa una muestra específica ni una fotografía de átomos.
