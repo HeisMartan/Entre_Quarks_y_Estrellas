@@ -205,3 +205,11 @@ footer{flex-wrap:wrap}
 @media(max-width:800px){.hero-project{margin-top:0;justify-self:start;max-width:540px;width:100%}}
 
 @media(min-width:801px){.hero-project{position:relative;left:min(160px,max(16px,calc((100vw - 1180px) / 2 - 16px)))}}
+
+/* Efecto túnel: lectura continua y columna visual independiente. */
+.tunnel-reading-layout{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:28px;align-items:start}.theme-tunnel .tunnel-reading-layout>#tunel-lectura{width:100%;max-width:none;margin:0}.tunnel-visual-rail{display:flex;flex-direction:column;gap:38px;padding-top:12px;min-width:0}.tunnel-visual-rail>.tunnel-side-visual{width:100%;max-width:290px;margin:0}.theme-tunnel .tunnel-side-visual img{background:#fff;max-height:270px;object-fit:contain}.theme-tunnel .tunnel-side-visual video{background:#000;max-height:190px}.theme-tunnel .tunnel-side-visual figure>a{background:#fff}.theme-tunnel .tunnel-side-visual figcaption{padding:13px 15px;font-size:11px}.theme-tunnel .tunnel-side-visual figcaption strong{font-size:12px}.theme-tunnel .tunnel-side-visual small{font-size:8px}
+@media(max-width:1099px){.tunnel-reading-layout{grid-template-columns:1fr}.theme-tunnel .tunnel-reading-layout>#tunel-lectura{max-width:820px}.tunnel-visual-rail{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:820px;padding-top:0;margin:0 0 26px}.tunnel-visual-rail>.tunnel-side-visual{max-width:none}.tunnel-visual-rail>.tunnel-side-visual::before{display:none}}
+@media(max-width:600px){.tunnel-visual-rail{grid-template-columns:1fr;justify-items:center;gap:24px}.tunnel-visual-rail>.tunnel-side-visual{max-width:320px}}
+
+/* Separar la animación de la primera ilustración sin alterar los párrafos. */
+@media(min-width:1100px){.tunnel-visual-rail>.tunnel-side-visual:nth-child(2){margin-top:480px}}
