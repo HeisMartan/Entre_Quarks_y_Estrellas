@@ -17,7 +17,7 @@ En HeisMartan/Entre_Quarks_y_Estrellas, abre Add file → Upload files. Arrastra
 
 Para activar el sitio: Settings → Pages → Deploy from a branch → main → /(root) → Save. La dirección esperada es https://HeisMartan.github.io/Entre_Quarks_y_Estrellas/ .
 
-Para actualizar, sube los archivos modificados desde esta misma carpeta. La copia anterior «Para subir a GitHub» ha quedado obsoleta: no utilizarla.
+Para actualizar, sube los archivos modificados desde esta misma carpeta. La copia anterior "Para subir a GitHub" ha quedado obsoleta: no utilizarla.
 
 ## Editar y probar
 
