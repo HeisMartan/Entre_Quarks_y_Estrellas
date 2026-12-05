@@ -32,3 +32,9 @@ Las fotografías se presentan con encuadre de fondo y capa oscura. Las visualiza
 
 
 - Representación de lectura STM: assets/tunel-stm-ilustracion.svg. Esquema vectorial propio de Entre Quarks y Estrellas, con manchas claras como máximos de contraste. Ilustración conceptual, sin datos experimentales ni escala física. No representa una muestra específica ni una fotografía de átomos.
+
+- Reloj de luz: assets/reloj-luz-langevin.gif (510 × 302, unos 100 KB). Animación externa de Prokaryotic Caspase Homolog, 2023. Fuente: https://commons.wikimedia.org/wiki/File:Langevin_Light_Clock.gif . CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . Archivo completo sin modificar. Se reproduce a petición del lector, con control para detener y reiniciar. La L de la animación corresponde a la h del artículo.
+
+- Retrato de Miguel Alcubierre: assets/miguel-alcubierre.jpg, miniatura de 960 × 640 de Wikimedia Commons. Foto: alviseni / Campus Party México powered by MoviStar, 23 de julio de 2011. Fuente: https://commons.wikimedia.org/wiki/File:Miguel_Alcubierre_Moya.jpg . CC BY 2.0, https://creativecommons.org/licenses/by/2.0/ . Encuadre adaptado mediante CSS, archivo sin editar.
+
+- Burbuja de curvatura: assets/alcubierre-curvatura.mp4, animación conceptual externa de WarpDrives / WarpBubbleSim Contributors. Fuente: https://github.com/mthiel74/WarpDrives/blob/main/images/warp_drive_hero.mp4 . Licencia MIT, copia íntegra en assets/warpdrives-LICENSE.txt. Vídeo sin editar. assets/alcubierre-curvatura-poster.png es el primer fotograma de la versión GIF original del mismo proyecto, convertido a PNG. La cuadrícula es una representación conceptual y el rojo representa energía negativa en el modelo del autor, no una estela de combustible.
