@@ -216,5 +216,5 @@ footer{flex-wrap:wrap}
 
 
 /* Esquema sencillo junto al texto sobre lo que aparece en pantalla. */
-.stm-reading-layout{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:28px;align-items:end;margin-top:32px}.theme-tunnel .stm-reading-layout>#tunel-real{width:100%;max-width:none;margin:0}.stm-reading-layout>.stm-screen-visual{width:100%;max-width:290px;margin:0 0 30px}.stm-screen-visual img{background:#09141c}.stm-screen-visual figcaption{font-size:11px;padding:13px 15px}.stm-screen-visual figcaption strong{font-size:12px}
-@media(max-width:1099px){.stm-reading-layout{grid-template-columns:1fr;gap:24px}.theme-tunnel .stm-reading-layout>#tunel-real{max-width:820px}.stm-reading-layout>.stm-screen-visual{justify-self:center;max-width:320px}.stm-screen-visual::before{display:none}}
+.stm-reading-layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(220px,25vw,290px);gap:28px;align-items:end;margin-top:32px}.theme-tunnel .stm-reading-layout>#tunel-real{width:100%;max-width:none;margin:0}.stm-reading-layout>.stm-screen-visual{width:100%;max-width:290px;margin:0 0 30px}.stm-screen-visual img{background:#09141c}.stm-screen-visual figcaption{font-size:11px;padding:13px 15px}.stm-screen-visual figcaption strong{font-size:12px}
+@media(max-width:900px){.stm-reading-layout{grid-template-columns:1fr;gap:24px}.theme-tunnel .stm-reading-layout>#tunel-real{max-width:820px}.stm-reading-layout>.stm-screen-visual{justify-self:center;max-width:320px}.stm-screen-visual::before{display:none}}
