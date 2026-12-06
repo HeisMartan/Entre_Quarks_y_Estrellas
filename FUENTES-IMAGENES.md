@@ -38,3 +38,10 @@ Las fotografías se presentan con encuadre de fondo y capa oscura. Las visualiza
 - Retrato de Miguel Alcubierre: assets/miguel-alcubierre.jpg, miniatura de 960 × 640 de Wikimedia Commons. Foto: alviseni / Campus Party México powered by MoviStar, 23 de julio de 2011. Fuente: https://commons.wikimedia.org/wiki/File:Miguel_Alcubierre_Moya.jpg . CC BY 2.0, https://creativecommons.org/licenses/by/2.0/ . Encuadre adaptado mediante CSS, archivo sin editar.
 
 - Burbuja de curvatura: assets/alcubierre-curvatura.mp4, animación conceptual externa de WarpDrives / WarpBubbleSim Contributors. Fuente: https://github.com/mthiel74/WarpDrives/blob/main/images/warp_drive_hero.mp4 . Licencia MIT, copia íntegra en assets/warpdrives-LICENSE.txt. Vídeo sin editar. assets/alcubierre-curvatura-poster.png es el primer fotograma de la versión GIF original del mismo proyecto, convertido a PNG. La cuadrícula es una representación conceptual y el rojo representa energía negativa en el modelo del autor, no una estela de combustible.
+
+
+## Apoyos visuales de las cuatro interacciones
+
+- interacciones-onda-electromagnetica.gif: And1mu, EM-Wave.gif. Animación de una onda electromagnética linealmente polarizada. CC BY-SA 4.0. Sin modificaciones. https://commons.wikimedia.org/wiki/File:EM-Wave.gif y https://creativecommons.org/licenses/by-sa/4.0/
+- interacciones-quarks-gluones.png: Bakeed, Proton Quark Structure.png (2019). Ilustración de los quarks de valencia del protón y de su interacción mediante gluones. CC0 1.0. Sin modificaciones. https://commons.wikimedia.org/wiki/File:Proton_Quark_Structure.png y https://creativecommons.org/publicdomain/zero/1.0/
+- interacciones-ligo-hanford.jpg: Caltech/MIT/LIGO Laboratory, Aerial View Of LIGO Hanford.jpg. Dominio público según la ficha de Commons. Sin modificaciones. https://commons.wikimedia.org/wiki/File:Aerial_View_Of_LIGO_Hanford.jpg
